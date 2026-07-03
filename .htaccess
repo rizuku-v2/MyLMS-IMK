@@ -1,0 +1,4 @@
+# Pastikan index.php dipakai sebagai halaman default sehingga Apache tidak
+# menampilkan daftar isi folder (Index of /mylms).
+DirectoryIndex index.php
+Options -Indexes

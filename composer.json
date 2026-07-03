@@ -1,0 +1,16 @@
+{
+    "name": "rizu/mylms",
+    "description": "MyLMS - Learning Management System berbasis PHP",
+    "type": "project",
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        },
+        "files": [
+            "app/Helpers/functions.php"
+        ]
+    }
+}

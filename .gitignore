@@ -1,0 +1,24 @@
+# ==== Lingkungan & rahasia ====
+.env
+
+# ==== Dependensi ====
+/vendor/
+node_modules/
+composer.lock
+
+# ==== Runtime storage (folder dipertahankan, isinya diabaikan) ====
+/storage/cache/*
+!/storage/cache/.gitkeep
+/storage/logs/*
+!/storage/logs/.gitkeep
+/storage/uploads/tugas/*
+!/storage/uploads/tugas/.gitkeep
+
+# ==== OS / editor ====
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.log
